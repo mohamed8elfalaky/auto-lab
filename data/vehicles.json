@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "generated_at": "2026-12-14T01:21:36.565Z",
+  "selectable": 1,
+  "library_vehicles": 239,
+  "rule_ar": "تظهر هنا فقط السيارات التي عندنا لها ملف بيانات محرك بمصادر. باقي سيارات المكتبة بلا بيانات محرك مسجلة، فلا نعرضها ولا نخترع لها توافقًا."
+ },
+ "vehicles": [
+  {
+   "id": "toyota_corolla_EG_MODEL_DOSSIER",
+   "make": "Toyota",
+   "model": "Corolla",
+   "market": "EG",
+   "generation_code": "E210",
+   "model_year_start": 2019,
+   "model_year_end": null,
+   "engine_code": "2ZR-FE",
+   "displacement_cc": 1798,
+   "cylinders": 4,
+   "configuration": "inline-4",
+   "transmission_code": null,
+   "verified_parts": [
+    "water_pump",
+    "thermostat_housing",
+    "oil_filter_housing",
+    "oil_pan",
+    "spark_plug",
+    "ignition_coils",
+    "oil_filter"
+   ],
+   "source_count": 7,
+   "sources": [
+    {
+     "id": "rm-cooling",
+     "title": "Toyota 2ZR-FE Repair Manual - Cooling",
+     "url": "https://jdmfsm.info/Auto/Japan/Toyota/Corolla/2019/Repair%20Manual/RM100000001MK5X.html"
+    },
+    {
+     "id": "rm-waterpump",
+     "title": "Toyota 2ZR-FE Repair Manual - Water pump installation",
+     "url": "https://jdmfsm.info/Auto/Japan/Toyota/Corolla/2019/Repair%20Manual/RM1000000009WIG.html"
+    },
+    {
+     "id": "rm-ignition",
+     "title": "Toyota 2ZR-FE Repair Manual - Ignition",
+     "url": "https://jdmfsm.info/Auto/Japan/Toyota/Corolla/2019/Repair%20Manual/RM1000000009VRF.html"
+    },
+    {
+     "id": "rm-lube",
+     "title": "Toyota 2ZR-FE Repair Manual - Lubrication",
+     "url": "https://jdmfsm.info/Auto/Japan/Toyota/Corolla/2019/Repair%20Manual/RM100000000T855.html"
+    },
+    {
+     "id": "rm-coolant",
+     "title": "Toyota 2ZR-FE Repair Manual - Coolant",
+     "url": "https://jdmfsm.info/Auto/Japan/Toyota/Corolla/2019/Repair%20Manual/RM1000000009WID.html"
+    },
+    {
+     "id": "dealer-parts",
+     "title": "Frontier Toyota parts - water pump 16100-39466 (2ZRFE)",
+     "url": "https://parts.frontiertoyota.com/oem-parts/toyota-water-pump-1610039466"
+    },
+    {
+     "id": "eg-filter",
+     "title": "Toyone1 - Toyota Genuine oil filter 90915-YZZN2 (Corolla)",
+     "url": "https://toyone1.com/product/%d9%81%d9%84%d8%aa%d8%b1-%d8%b2%d9%8a%d8%aa-%d8%b5%d8%a7%d8%ac-%d8%a3%d8%b5%d9%84%d9%8a-%d8%aa%d9%88%d9%8a%d9%88%d8%aa%d8%a7-90915-yzzn2"
+    }
+   ],
+   "note_ar": "البيانات المسجلة هنا كلها من دليل خدمة 2ZR-FE ومن صفحات مواصفات، وكل قيمة تحمل مصدرها. أي حقل غير مسجل يظل فارغًا."
+  }
+ ]
+}

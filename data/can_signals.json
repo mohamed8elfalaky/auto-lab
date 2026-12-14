@@ -1,0 +1,134 @@
+{
+ "source": "opendbc (commaai) — toyota_2017_ref_pt.dbc",
+ "licence": "MIT",
+ "url": "https://github.com/commaai/opendbc",
+ "note": "Signal names and units only. No pin numbers, no wiring claims.",
+ "signals": [
+  {
+   "message": "ACN1S07",
+   "message_id": 944,
+   "name": "TR_TEMP",
+   "bits": 8,
+   "unit": null
+  },
+  {
+   "message": "AVN1S13",
+   "message_id": 933,
+   "name": "DIR_TURN",
+   "bits": 5,
+   "unit": "degree"
+  },
+  {
+   "message": "AVN1S13",
+   "message_id": 933,
+   "name": "COMPASS",
+   "bits": 6,
+   "unit": "degree"
+  },
+  {
+   "message": "AVN1S13",
+   "message_id": 933,
+   "name": "DIR",
+   "bits": 6,
+   "unit": "degree"
+  },
+  {
+   "message": "DS12F02",
+   "message_id": 1041,
+   "name": "PCSTEMP",
+   "bits": 1,
+   "unit": null
+  },
+  {
+   "message": "DS12F02",
+   "message_id": 1041,
+   "name": "PCTEMP2",
+   "bits": 1,
+   "unit": null
+  },
+  {
+   "message": "ECT1F03",
+   "message_id": 464,
+   "name": "NT",
+   "bits": 16,
+   "unit": "rpm"
+  },
+  {
+   "message": "ENG1F07",
+   "message_id": 452,
+   "name": "NE1",
+   "bits": 16,
+   "unit": "rpm"
+  },
+  {
+   "message": "ENG1F07",
+   "message_id": 452,
+   "name": "ENTCAL2",
+   "bits": 8,
+   "unit": "rpm"
+  },
+  {
+   "message": "STR1S01",
+   "message_id": 37,
+   "name": "SSA",
+   "bits": 12,
+   "unit": "deg"
+  },
+  {
+   "message": "STR1S01",
+   "message_id": 37,
+   "name": "SSAZ",
+   "bits": 12,
+   "unit": "deg"
+  },
+  {
+   "message": "STR1S01",
+   "message_id": 37,
+   "name": "SSAS",
+   "bits": 4,
+   "unit": "deg"
+  },
+  {
+   "message": "STR1S01",
+   "message_id": 37,
+   "name": "SSAV",
+   "bits": 12,
+   "unit": "deg/s"
+  },
+  {
+   "message": "VSC1S07",
+   "message_id": 800,
+   "name": "ASLP",
+   "bits": 8,
+   "unit": "deg"
+  },
+  {
+   "message": "VSC1S14",
+   "message_id": 562,
+   "name": "VWPFRPM",
+   "bits": 1,
+   "unit": null
+  },
+  {
+   "message": "VSC1S14",
+   "message_id": 562,
+   "name": "VWPFRPMS",
+   "bits": 1,
+   "unit": null
+  },
+  {
+   "message": "YGS1S03",
+   "message_id": 36,
+   "name": "YR",
+   "bits": 10,
+   "unit": "deg/sec"
+  },
+  {
+   "message": "YGS1S03",
+   "message_id": 36,
+   "name": "YR_DIF",
+   "bits": 8,
+   "unit": "deg/sec"
+  }
+ ]
+}

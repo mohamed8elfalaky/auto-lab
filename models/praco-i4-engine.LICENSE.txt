@@ -1,0 +1,14 @@
+"4 Cylinder Engine Model" by Praco (Prachi)
+Source: https://www.printables.com/model/1910755-4-cylinder-engine-model
+Files used: 4-cylinder-engine-model_stl-model_files.zip (14 STL parts, 10 MB)
+Licence: Public Domain (Printables licence field: "Creative Commons (International License) - Public Domain")
+  sharing without attribution: allowed
+  remix culture: allowed
+  commercial use: allowed
+Downloaded: 2026-12-14
+Change made by AUTO LAB 3D: the 14 STL parts were packed into one GLB
+(public/models/praco-i4-engine.glb) with a separate node per part, positions
+normalised to a 1.0 unit bounding box. No geometry was altered.
+
+State: the STL parts are in PRINT LAYOUT, not assembled. They need positioning
+before this can stand in the engine bay. See BUILD-NOTES.md.

@@ -1,0 +1,5 @@
+Source: opendbc (comma.ai) — https://github.com/commaai/opendbc
+File used: opendbc/dbc/toyota_2017_ref_pt.dbc
+Licence: MIT (see the opendbc repository for the full text)
+Use here: signal names, message ids and units only, to label live-data fields in the scan tool.
+No wiring, pin numbers or manufacturer drawings are taken from it.

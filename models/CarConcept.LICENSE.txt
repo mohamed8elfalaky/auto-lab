@@ -1,0 +1,9 @@
+Model: "Car Concept" (carconcept-clean.glb, derived from carconcept.glb)
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Original: https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb
+Author: Eric Chadwick, Darmstadt Graphics Group GmbH (2024)
+Licence: CC BY 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Changes made: removed the steering-wheel emblem node, removed the licence-plate geometry and its
+textures that carried the Khronos Group and 3D Commerce logos (trademarks, not covered by CC BY),
+and dropped textures left unused. No other geometry or material was altered.
+Attribution shown in the app footer and in the repository README.

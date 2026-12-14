@@ -1,0 +1,7 @@
+Model: "Car Engine" (car-engine.glb)
+Source: https://grab3d.com/models/vehicles/car-engine/
+Author: Grab3D (grab3d.com)
+Licence: CC0 1.0 Universal (public domain dedication)
+Licence URL: https://creativecommons.org/publicdomain/zero/1.0/
+Downloaded: 2026-12-14
+Notes: 19,668 triangles, 2K PBR textures, 0.71 x 0.71 x 0.81 m. Single mesh (not part-separable).

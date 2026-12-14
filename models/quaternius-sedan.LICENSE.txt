@@ -1,0 +1,14 @@
+"NormalCar2" car model by Quaternius
+Source page: https://poly.pizza/m/unqqkULtRU (Poly Pizza, "Car" by Quaternius)
+Direct file: https://static.poly.pizza/d35173c8-6078-4367-8f87-b1f2599f0bb7.glb
+Licence: CC0 1.0 Universal (Public Domain Dedication)
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Commercial use: allowed. Attribution: not required (credited anyway).
+Downloaded: 2026-12-14
+File in repo: public/models/quaternius-sedan.glb (174,320 bytes, 3,124 triangles,
+4 meshes: body + back wheels + front left wheel + front right wheel).
+
+Change made by AUTO LAB 3D: the body mesh was split by triangle centroid into a shell
+and a hood so the hood can be lifted as its own object (the original has one body mesh),
+the shell is scaled to a 4.4 m car length, and the car is stood on the workshop floor.
+No geometry was otherwise altered.
