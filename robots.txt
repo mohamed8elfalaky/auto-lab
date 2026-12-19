@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamed8elfalaky.github.io/auto-lab/sitemap.xml
